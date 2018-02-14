@@ -1,1 +1,1 @@
-Welcome to the CodeFarmer wiki!
+[Team roles](https://github.com/LameLemon/CodeFarmer/wiki/Team-Roles)
