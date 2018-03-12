@@ -1,0 +1,1 @@
+The `load.js` file is responsible for loading all the in-game assets. This includes audio, sprites, maps and any other resources the game needs to run. This also displays the loading screen before the actual title screen is made available to the user. From here the program calls to the next game state `title.js`.
