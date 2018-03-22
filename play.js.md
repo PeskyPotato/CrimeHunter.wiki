@@ -16,12 +16,25 @@ This assigns this adds a weapon to our game object, it assigns the bullet sprite
 
 Within the create the enemies and regular vehicles are also instantiated.
 
-[F]
+## Update
+This is the main update function, which is the game loop, it checks for collisions, updates movement on the map and listens for user input. By using `game.input.keyboard.isDown()` we which key is down and take the appropriate action, whether it be firing a gun or moving the player. 
 
-# Player
+[Explain civil and enemy loop]
 
-# Enemies
+The next main part of the update is checking for collisions. through the `collide` and `overlap` functions within the Phaser library we can determine which objects on screen are in contact with each other. By using the information from these functions we can take the desired actions, such as increasing score if a bullet collides with the enemy or decreasing health if the player collides with a normal vehicle.
 
-# NPC
+# Player and Enemy objects
 
+A new player object is instantiated with the x and y coordinates as parameters as follow, 
+```
+      this.player = new Player(playerX, playerY);
+```
+The object specifies which sprite belongs to the player through the `player.frame` property. The object contains other properties such as score, health, speed and animations. In addition, it also contains functions of its own, this includes `player.update` which updates players movement and the camera. This called from the main update function.
+
+# Other functions
+## move()
+The move function takes an object and edits the velocity in both the x and y direction based on the objects yDest or xDest property. The `yDest` and `xDest` properties are where the object wants to go before the next update cycle. The move functions adjusts the objects velocity in the x and y keeping in account the objects speed to make to make it move.
+
+## updateScore()
+This functions takes the player object and updates the score in `localStorage`. This updates the score so it can be displayed on the leader board. The old score is popped off and the new score is popped on. This is done because the current games score is always on the top of the stack.
 
