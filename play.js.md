@@ -32,9 +32,22 @@ A new player object is instantiated with the x and y coordinates as parameters a
 The object specifies which sprite belongs to the player through the `player.frame` property. The object contains other properties such as score, health, speed and animations. In addition, it also contains functions of its own, this includes `player.update` which updates players movement and the camera. This called from the main update function.
 
 # Other functions
-## move()
+## move(b)
 The move function takes an object and edits the velocity in both the x and y direction based on the objects yDest or xDest property. The `yDest` and `xDest` properties are where the object wants to go before the next update cycle. The move functions adjusts the objects velocity in the x and y keeping in account the objects speed to make to make it move.
 
-## updateScore()
+## updateScore(b)
 This functions takes the player object and updates the score in `localStorage`. This updates the score so it can be displayed on the leader board. The old score is popped off and the new score is popped on. This is done because the current games score is always on the top of the stack.
+
+## nextLevel(player, noOfKills, curLevelInt)
+This is called when the player reaches the end of map, this is determined by the following if statement
+```
+      if (this.player.y < 100){
+        nextLevel(this.player, this.curLevel[8], this.curLevelInt);
+      }
+```
+This is triggered when the players y co-ordinates are less than 100 and so it calls nextLevel passing in the player object, the number of kills required to win, and the current level as an integer. The function contains and a set of if-statements which determines whether to level-up or to stay on the same level. Accordingly the `condition` variable is assigned an integer. This variable is explained in more depth in [preLevel.js](https://github.com/LameLemon/CrimeHunter/wiki/preLevel.js). After the variable is assigned the `preLevel` state is started.
+
+## addLanes(listOfLanes)
+
+## addRandomCars(civils, numberOfRandomCars, y)
 
