@@ -79,7 +79,8 @@ This functions is to set the number of lanes that we want the random cars to mov
 #### addRandomCars(civils, numberOfRandomCars, y)
 What this function do is to add the random cars to game. It takes the object that we have created as a group, the number of cars that we want to appear on the street, and the starting Y-Axis of the car. For every car that we create, we assign its lane randomly from the array that we have created using addLane(), and its Y-Axis is deducted 150 for each car to give them some space from one another.
 
-##preLevel.js
+## preLevel.js
+
 The `preLevel.js` file is created to display the level information before the start of a level. This includes how many enemies must be killed, whether the player lost or won and which level is about to start. The preLevel gets this information from the `play.js` file in a global variable declared in `preLevel.js` called `condition`. If the player has died the variable is set to 2, and the level restarts. If the variable is set to 1 it means the player has won and the next level is started. Lastly, if the variable is a 3 it means the player has failed to kill the required amount of enemies and has to restart the level.
 
 The delay for the text objects is set by using `game.time.events.add(Phaser.Timer.SECOND * 5, fadePicture, this);`. Here the delay is set to five seconds and after the time period is over `fadePicture` is called and this starts the play state.
