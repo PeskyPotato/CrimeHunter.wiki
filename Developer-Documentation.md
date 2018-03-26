@@ -6,12 +6,12 @@ In short, `game.js` starts the canvas and adds all the states of the game then c
 
 # File Descriptions
 ## Files
-* [boot.js](https://github.com/LameLemon/CrimeHunter/wiki/boot.js)
-* [game.js](https://github.com/LameLemon/CrimeHunter/wiki/game.js)
-* [load.js](https://github.com/LameLemon/CrimeHunter/wiki/load.js)
-* [play.js](https://github.com/LameLemon/CrimeHunter/wiki/play.js)
-* [preLevel.js](https://github.com/LameLemon/CrimeHunter/wiki/preLevel.js)
-* [title.js](https://github.com/LameLemon/CrimeHunter/wiki/title.js)
+* [boot.js](https://github.com/LameLemon/CrimeHunter/wiki/Developer-Documentation#bootjs)
+* [game.js](https://github.com/LameLemon/CrimeHunter/wiki/Developer-Documentation#gamejs)
+* [load.js](https://github.com/LameLemon/CrimeHunter/wiki/Developer-Documentation#bootjs)
+* [play.js](https://github.com/LameLemon/CrimeHunter/wiki/Developer-Documentation#bootjs)
+* [preLevel.js](https://github.com/LameLemon/CrimeHunter/wiki/Developer-Documentation#preLeveljs)
+* [title.js](https://github.com/LameLemon/CrimeHunter/wiki/Developer-Documentation#titlejs)
 
 ## boot.js
 The boot file initializes the Arcade Physics engine for our game within the create function. After doing so we proceed onto the next game state, `load.js`.
@@ -77,7 +77,12 @@ This is triggered when the players y co-ordinates are less than 100 and so it ca
 This functions is to set the number of lanes that we want the random cars to move along the X-Axis. The input of this function is an array of the lanes (X-Axis) that we want to set. If we have not set the lanes yet, it will simply take the array and set those as the valid lanes for the random cars’ movement; otherwise, it will go through the array to check for the lanes that we have not set.
 
 #### addRandomCars(civils, numberOfRandomCars, y)
-What this function do is to add the random cars to game. It takes the object that we have created as a group, the number of cars that we want to appear on the street, and the starting Y-Axis of the car. For every car that we create, we assign its lane randomly from the array that we have created using addLane(), and its Y-Axis is deducted 150 for each car to give them some space from one another.  
+What this function do is to add the random cars to game. It takes the object that we have created as a group, the number of cars that we want to appear on the street, and the starting Y-Axis of the car. For every car that we create, we assign its lane randomly from the array that we have created using addLane(), and its Y-Axis is deducted 150 for each car to give them some space from one another.
+
+##preLevel.js
+The `preLevel.js` file is created to display the level information before the start of a level. This includes how many enemies must be killed, whether the player lost or won and which level is about to start. The preLevel gets this information from the `play.js` file in a global variable declared in `preLevel.js` called `condition`. If the player has died the variable is set to 2, and the level restarts. If the variable is set to 1 it means the player has won and the next level is started. Lastly, if the variable is a 3 it means the player has failed to kill the required amount of enemies and has to restart the level.
+
+The delay for the text objects is set by using `game.time.events.add(Phaser.Timer.SECOND * 5, fadePicture, this);`. Here the delay is set to five seconds and after the time period is over `fadePicture` is called and this starts the play state.
 
 ## title.js
 The `title.js` file is responsible for displaying the title screen. In it's `create` function the script takes the score and level from the browser data using `localStorage`. If these values are undefined it means the user is playing the game for the first time and therefore starts at level 0. If not it sets the current level to the last level the user stopped at in lines 21 to 25. 
