@@ -1,6 +1,11 @@
 # Code Description
 Crime Hunter is a two-dimensional top-down game written in JavaScript using the Phaser framework. The code for this project is split up into multiple JavaScript files, below are a list of these files. Clicking on any one of them will give you a more in depth view of what the code in that file does.
 
+## Setup
+Clone the repository locally by executing `git clone https://github.com/LameLemon/CrimeHunter.git`. Any of the files can be edited within any text editor. 
+
+To test the game when coding you can run host the game locally. The recommended way of doing this is through Python, any version will do. Navigate to the top folder in the CrimeHunter directory and run (Python 2) `python -m SimpleHTTPServer` or (Python 3) `python -m http.server`. Now in a browser go to `127.0.0.1:8000` to play the game.
+
 ## Overview
 In short, `game.js` starts the canvas and adds all the states of the game then calls `boot.js`. In this file the game is launched and `load.js` is called. This file is responsible for loading all the assets required for the game after doing so it calls `title.js`. This file is where the title screen is located, from here the user can start the game, which navigates over to `preLevel.js`. In here the level information is displayed for the user, after five seconds `play.js` is started which begins the game.
 
