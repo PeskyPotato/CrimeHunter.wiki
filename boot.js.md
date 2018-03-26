@@ -1,1 +1,0 @@
-The boot file initializes the Arcade Physics engine for our game within the create function. After doing so we proceed onto the next game state, `load.js`.
