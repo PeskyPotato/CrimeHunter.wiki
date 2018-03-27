@@ -1,10 +1,9 @@
-
 ## Team Roles
-* [Darasy Reth](https://github.com/darasy) - Game Objects/Graphics, Animation and Sound
-* [Yizhou](https://github.com/sunyizhou) - Game Environment/Game Objects
-* [Gary Dos Santos](https://github.com/LameLemon) - In-Game Physics/Code Review
-* [Lin](https://github.com/linlinlin3) - Game Environment/Graphics, Animation and Sound
-* [Jiayi Zheng](https://github.com/JiayiZheng) - In-Game Physics/Game Objects
+* [Darasy Reth](https://github.com/darasy) - Game Objects Movements / Code Review
+* [Yizhou](https://github.com/sunyizhou) - Game Environment / Game Objects
+* [Gary Dos Santos](https://github.com/LameLemon) - In-Game Physics / Code Review / Graphics, Animation and Sound
+* [Lin](https://github.com/linlinlin3) - Game Objects Movements
+* [Jiayi Zheng](https://github.com/JiayiZheng) - Game Objects / Game Environment
 
 ### Role Descriptions
 * In-Game Physics:
